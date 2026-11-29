@@ -78,4 +78,4 @@ Read the [Privacy Policy](https://github.com/WestCoastGod/Listenling-Tool/blob/m
 
 ## Support
 
-For help or feedback, contact [cx94652481@gmail.com].
+For help or feedback, contact cx94652481@gmail.com
