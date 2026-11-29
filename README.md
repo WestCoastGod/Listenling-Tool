@@ -1,6 +1,7 @@
 # Listenling
 
-<img width="300" alt="Listenling Icon Grid" src="https://github.com/user-attachments/assets/852b0bc8-7c70-4362-be2e-8470c222fa74" />
+<img width="750" alt="Listenling Icon Horizontal" src="https://github.com/user-attachments/assets/cf96c14f-81bc-4160-ba1c-249c07bdcecf" />
+
 
 ### Your music. Your way.
 
@@ -11,7 +12,7 @@ Listenling brings Spotify, Apple Music, and general music and audio playback to 
 
 Coming soon to the Mac App Store.
 Download at the same repository release.
-[Click here to download](https://github.com/WestCoastGod/Listenling-Tool/releases/download/v1.3.0/Listenling.dmg)
+[Click here to download](https://github.com/WestCoastGod/Listenling-Tool/releases/download/v1.4.0/Listenling.dmg)
 
 
 ## Screenshots
@@ -65,10 +66,10 @@ Manage Listenling in one place.
 
 ## Compatibility
 
-- macOS 13 or later
-- Spotify or Apple Music
-- Normal audio applications, including broswers
-- Audio-reactive equalizer requires macOS 14.2 or later; earlier versions use a simulated animation.
+- macOS 13 or later.
+- Spotify or Apple Music.
+- Other audio applications, including broswers playing let's say YouTube video.
+- Audio-reactive equalizer requires macOS 14.2 or later, earlier versions use a simulated animation.
 
 ## Privacy
 
